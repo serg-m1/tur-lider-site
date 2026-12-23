@@ -5,5 +5,6 @@
 
 - `img/krugosvetka/` — фото страницы «Кругосветка Алтая · 4–17 июля 2027»
   (https://telegra.ph/Tury-TurLidera-Krugosvetka-Altaya-2027-10-14). Ширина 1400 px, JPEG.
+- `img/kucherla/` — фото страницы «Там, где время остановилось» (вертолётный тур 26.06–03.07.2027, Кучерла). Ширина 1400 px, JPEG.
 
 Instagram: [@tour___leader](https://www.instagram.com/tour___leader/)
